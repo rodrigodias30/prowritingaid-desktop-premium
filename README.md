@@ -62,3 +62,4 @@ Set the genre profile before your first report and leave real-time scoring disab
 Prowritingaid is a trademark of its respective owner. Prowritingaid Desktop Premium is a Windows desktop application, and report categories, export options, and scoring behavior can differ between releases, so check the vendor documentation for your installed version.
 
 <!-- m:dfba4ad31c -->
+
